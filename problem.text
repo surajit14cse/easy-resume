@@ -1,0 +1,69 @@
+Here is your high-level executive plan for ResumeCraft.
+1. Design Strategy: "The User First"
+
+Since typing on a mobile device is harder than on a desktop, your design must prioritize speed and minimizing friction.
+Visual Language
+
+    Card-Based UI: Instead of a long scrolling form, use cards for different sections (Education, Work, Skills). This makes the interface feel organized and less like a "test."
+
+    Color Psychology: Use a palette of Deep Navy (Trust), Clean White (Professionalism), and Action Blue (Progress).
+
+    Micro-interactions: When a user finishes a section, show a small "check-mark" animation. This provides a sense of accomplishment.
+
+The "Signature" Experience
+
+    Smoothing Algorithm: Don't just record the finger movement; use an "ink-smoothing" process so that even a finger-drawn signature looks like it was made with a real pen.
+
+    Transparency: Ensure the signature is saved without a white background so it can overlap with lines or text in the PDF, looking more authentic.
+
+2. Information Architecture (The Data Map)
+
+You need to organize how data flows from the user’s brain to the final document.
+A. Input Logic
+
+    Smart Forms: If a user types "Google" as a company, the app should ideally suggest "Software Engineer" or "Marketing Manager" to save them typing time.
+
+    Progressive Disclosure: Hide advanced fields (like "GPA" or "LinkedIn Profile") under an "Optional" toggle to keep the main screen clean.
+
+B. Image Handling
+
+    Aspect Ratio Locking: Force the profile image to a specific ratio (usually 1:1 square) during the upload phase so it doesn't look stretched on the final resume.
+
+3. Product Specification (Feature Tiers)
+
+To build this effectively, separate your features into "Must-Haves" and "Delight-Haves."
+Category	Must-Haves (Phase 1)	Delight-Haves (Phase 2)
+Templates	2 Basic Professional Layouts	10+ Creative & Modern Layouts
+Media	Image Gallery Upload	Built-in Camera & Background Remover
+Signature	Finger Drawing on Canvas	Signature Scan (Photo to Vector)
+Export	Standard PDF Generation	Export to Word (.docx) & Web Link
+Support	Local Data Storage	Cloud Sync (Google Drive/Dropbox)
+4. The "Engine" Logic (Non-Technical Explanation)
+
+How the software actually "builds" the resume:
+
+    The Collection Phase: The app stores all text, the location of the cropped photo, and the signature file in a temporary folder.
+
+    The Assembly Phase: The software uses a "Template Engine." Think of this like a digital stencil. It takes the "Name" variable and places it in the "Header" slot of the stencil.
+
+    The Rendering Phase: The software creates a virtual "Print Stream." It draws the text and images onto a virtual A4 page.
+
+    The Finalization Phase: The app "flattens" the layers into a PDF and asks the Android OS: "Which app wants to open this file?" (Email, WhatsApp, or File Manager).
+
+5. Quality Assurance (What to Test)
+
+    Boundary Testing: What happens if the user enters a 500-word job description? Does the text overlap the footer? (Your design needs Auto-Pagination).
+
+    Resolution Check: Ensure the profile image doesn't look blurry (pixelated) when the PDF is zoomed in.
+
+    Offline Mode: Users should be able to build their entire resume without an internet connection.
+
+6. Project Roadmap
+
+    Week 1: Wireframing & Prototyping. Draw every screen on paper or a tool like Figma. Define where the signature button goes.
+
+    Week 2: Data & Storage. Set up the system that "remembers" the user's name and photos even if they restart their phone.
+
+    Week 3: Layout & Media. Build the screens for the text area and the signature pad.
+
+    Week 4: PDF & Export. Connect the data to the PDF generator and test the "Share" functionality.
